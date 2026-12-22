@@ -1,0 +1,30 @@
+﻿# ============================================================
+# CẤU HÌNH PIPELINE GIAI ĐOẠN 2 - MASTER SKILL REGISTRY
+# ============================================================
+
+pipeline:
+  name: "master_skill_registry_pipeline"
+  version: "1.0.0"
+
+# Đường dẫn tương đối tính từ Project Root
+relative_paths:
+  courses_data: "data/processed/courses/All_Courses_Merged.csv"
+  train_triplet: "data/processed/triplets/triplet_final.csv"
+  master_registry: "data/processed/master_registry/master_skills_registry.csv"
+
+# Danh sách đường dẫn dự phòng khi chạy trên Kaggle
+kaggle_search_paths:
+  courses:
+    - "/kaggle/input/datasets/nguynthanhbnhminh/dataset-embedding/Courses_Dataset.csv"
+    - "/kaggle/input/dataset-embedding/Courses_Dataset.csv"
+    - "/kaggle/input/datasets/nguynthanhbnhminh/dataset-embedding/All_Courses_Merged.csv"
+  triplets:
+    - "/kaggle/input/datasets/nguynthanhbnhminh/dataset-embedding/train_triplet.csv"
+    - "/kaggle/input/dataset-embedding/train_triplet.csv"
+    - "/kaggle/input/dataset-embedding/triplet_final.csv"
+
+thresholds:
+  cosine_merge: 0.88          # Ngưỡng Semantic Embedding Tầng 3
+  dedup_ratio_min: 0.60       # Tỷ lệ khử trùng lặp tối thiểu (60%)
+  alias_density_min: 3.0      # Mật độ alias trung bình (3 - 15 alias/node)
+  collision_rate_max: 0.0     # Tỷ lệ va chạm hash ID tối đa (0.0%)

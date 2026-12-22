@@ -6,3 +6,4 @@ requests>=2.31
 selenium>=4.15
 setuptools>=68
 undetected-chromedriver>=3.5.5
+PyYAML>=6.0

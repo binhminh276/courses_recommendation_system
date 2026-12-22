@@ -11,6 +11,7 @@ notebook/**
 !preprocessing/*/
 !crawl/*/*.py
 !preprocessing/*/*.py
+!preprocessing/master_registry/*.yaml
 !crawl/*/.gitkeep
 !preprocessing/*/.gitkeep
 !notebook/.gitkeep
