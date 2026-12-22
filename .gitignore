@@ -1,22 +1,20 @@
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-*/.ipynb_checkpoints/*
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Local data & model weights (da luu tren Hugging Face)
-*.csv
-*.zip
-*.joblib
-*.safetensors
-*.bin
-courses_graph_db/
-
-# OS & Editor files
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-.env
+/*
+!/.gitignore
+!/requirements.txt
+!/crawl/
+!/preprocessing/
+!/notebook/
+crawl/**
+preprocessing/**
+notebook/**
+!crawl/*/
+!preprocessing/*/
+!crawl/*/*.py
+!preprocessing/*/*.py
+!crawl/*/.gitkeep
+!preprocessing/*/.gitkeep
+!notebook/.gitkeep
+!notebook/*.ipynb
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/.env*
