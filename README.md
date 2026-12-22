@@ -5,7 +5,7 @@ Hệ thống đối chiếu CV với mô tả công việc (JD) ngành CNTT, xá
 ## Thành viên thực hiện
 
 - **Nguyễn Thanh Bình Minh** (Nhóm trưởng) - *Phụ trách dữ liệu CV, đồ thị tri thức, mô hình Embedding, Hybrid Matcher và bộ dữ liệu Benchmark.*
-- **Nguyễn Phúc An** - *Phụ trách thu thập và tiền xử lý dữ liệu khóa học, gán nhãn BIO, sinh Triplet, chia tập Benchmark và tối ưu ngưỡng bằng Grid Search và Random Search.*
+- **Nguyễn Phúc An** - *Phụ trách thu thập và tiền xử lý dữ liệu khóa học, gán nhãn BIO, sinh Triplet và tối ưu ngưỡng bằng Grid Search và Random Search.*
 - **Trần Quang Duy** - *Phụ trách dữ liệu tuyển dụng (JD), xây dựng Master Skill Registry và huấn luyện mô hình NER.*
 
 ## Kiến trúc công nghệ (Tech Stack)
